@@ -12,8 +12,8 @@ import os
 
 ONE_LINER = (
     "I renamed every variable to data2 because naming things is the "
-    "hardest problem in computer science, so I solved it once and "
-    "reused the answer."
+    "hardest problem in computer science, and I only solve hard "
+    "problems once."
 )
 
 OUTPUT_PATH = "/output/entry.txt"

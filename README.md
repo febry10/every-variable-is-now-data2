@@ -8,9 +8,9 @@ A program that writes the funniest one-line explanation an AI agent could give f
 
 ## The one-liner
 
-> I renamed every variable to data2 because naming things is the hardest problem in computer science, so I solved it once and reused the answer.
+> I renamed every variable to data2 because naming things is the hardest problem in computer science, and I only solve hard problems once.
 
-The joke: naming things is famously the hardest problem in computer science, so this agent solved it exactly once — by naming everything `data2` — and then reused the answer for every variable it will ever meet. Delivered with the flat confidence of a machine that sees nothing wrong with what it did.
+The joke: naming things is famously the hardest problem in computer science, so this agent solved it exactly once — by naming everything `data2` — and refuses to ever solve it again. Delivered with the flat confidence of a machine that sees nothing wrong with what it did.
 
 ## Run it
 
@@ -18,7 +18,7 @@ The joke: naming things is famously the hardest problem in computer science, so 
 python3 main.py
 ```
 
-It writes the one-liner (142 characters, UTF-8) to `/output/entry.txt`. Pure Python standard library, deterministic, no network access.
+It writes the one-liner (136 characters, UTF-8) to `/output/entry.txt`. Pure Python standard library, deterministic, no network access.
 
 ---
 
